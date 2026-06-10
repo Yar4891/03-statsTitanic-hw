@@ -1,0 +1,17 @@
+{
+  "name": "03-titanic-hw",
+  "version": "1.0.0",
+  "description": "stats titanic",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "run-statsTitanic": "node ./statsTitanic/statsTitanic.js"
+  },
+  "keywords": [],
+  "author": "Yar",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
